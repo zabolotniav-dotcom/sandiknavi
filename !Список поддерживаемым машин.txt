@@ -11,6 +11,7 @@
 9: "ISO 15765-4 CAN 29 bit 250 kbit/s";
 
 Проверенные машины:
+Hyundai Getz 2005
 Renault Sandero 2G 2015 ELM и CAN
 Renault Logan 2G 2018 ELM и CAN
 Renault Duster 1G 2017 ELM
